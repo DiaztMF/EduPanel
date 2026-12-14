@@ -216,11 +216,11 @@ export default function DashboardPage() {
       >
         {/* ─── LEFT: Institution Logos ─── */}
         <div className="flex items-center gap-5">
-          {/* Dinas Pendidikan Kota Surakarta */}
+          {/* Dinas Pendidikan Provinsi Jawa Tengah */}
           <div className="flex items-center gap-3">
             <img
-              src="/DinasPendidikanKotaSurakarta_nobg.webp"
-              alt="Logo Dinas Pendidikan Kota Surakarta"
+              src="/pemprov-jateng.png"
+              alt="Logo Pemerintah Provinsi Jawa Tengah"
               style={{
                 height: "clamp(36px, 5vh, 56px)",
                 width: "auto",
@@ -238,7 +238,7 @@ export default function DashboardPage() {
                 className="font-bold text-gray-700 leading-tight"
                 style={{ fontSize: "clamp(0.56rem, 0.78vw, 0.74rem)" }}
               >
-                Kota Surakarta
+                Provinsi Jawa Tengah
               </span>
             </div>
           </div>
